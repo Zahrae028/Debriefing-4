@@ -52,8 +52,9 @@ function sortItemsAlphabetically() {
   itemList.innerHTML = ''
   for (let i = 0; i < newArray.length; i++) {
     const li = document.createElement('li');
-    li.textContent = newArray[i]
     
+    li.textContent = newArray[i];
+    itemList.appendChild(li);
   }
 
   
